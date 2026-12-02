@@ -1,5 +1,7 @@
 body{
 
+background-color: white;
+
 h1{
     font-size: 3.815rem;
     font-size: clamp(3.815rem, 3.456rem + 1.7950000000000004vw, 5.61rem);
