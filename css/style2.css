@@ -1,0 +1,23 @@
+body{
+
+h1{
+    font-size: 3.815rem;
+    font-size: clamp(3.815rem, 3.456rem + 1.7950000000000004vw, 5.61rem);
+}
+
+h2{
+    font-size: 3.052rem;
+    font-size: clamp(3.052rem, 2.8206rem + 1.1569999999999996vw, 4.209rem);
+}
+
+h3{
+    font-size: 2.441rem;
+    font-size: clamp(2.441rem, 2.2977999999999996rem + 0.7160000000000002vw, 3.157rem);
+}
+
+h4{
+    font-size: 1.953rem;
+    font-size: clamp(1.953rem, 1.8698000000000001rem + 0.41600000000000015vw, 2.369rem);
+}
+
+}
