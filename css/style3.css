@@ -28,3 +28,19 @@ html, body{
 @media (min-width: 40rem) {
     .nav-mobile {display: none}
 }
+
+.check {
+    position: absolute;
+    left: -500px;
+}
+
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 40rem) {
+    .nav-desktop {display: none;}
+    .hamburger {display: block;}
+    .nav-icon-hamburger {display: block;}
+    .nav-icon-close {display: none;}
+}
