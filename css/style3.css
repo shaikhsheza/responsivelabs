@@ -1,17 +1,30 @@
-.nav-desktop{
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.nav-desktop {
     display: block;
 }
 
-.nav-desktop ul{
+.nav-desktop ul {
     display: flex;
     flex-direction: row;
     list-style: none;
     gap: 16px;
 }
 
-.nav-mobile ul{
+.nav-mobile ul {
     display: flex;
     flex-direction: column;
     list-style: none;
     gap: 16px;
+}
+
+@media (max-width: 40rem) {
+    .nav-desktop {display: none;}
+}
+
+@media (min-width: 40rem) {
+    .nav-mobile {display: none}
 }
