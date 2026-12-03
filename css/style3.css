@@ -8,3 +8,10 @@
     list-style: none;
     gap: 16px;
 }
+
+.nav-mobile ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 16px;
+}
