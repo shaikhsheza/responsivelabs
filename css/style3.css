@@ -1,3 +1,10 @@
 .nav-desktop{
     display: block;
 }
+
+.nav-desktop ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 16px;
+}
