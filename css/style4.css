@@ -54,3 +54,27 @@ section {
     background-color: white;
     margin: 0.5rem;
 }
+
+@media (max-width: 87.5rem) {
+    .container {
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+    }
+    nav {
+        flex-direction: row;
+        width: 100%;
+    }
+    .content {
+        height: 100%;
+        flex: 10;
+    }
+}
+
+@media (max-width: 75rem) {
+    main {flex-direction: column;}
+    section {
+        height: 50%;
+        width: 100%;
+    }
+}
