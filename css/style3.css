@@ -14,19 +14,17 @@ html, body{
     gap: 16px;
 }
 
+.nav-mobile {
+    transform: translate(-150%);
+    transition: transfor
+    m 0.5s ease;
+    }
+
 .nav-mobile ul {
     display: flex;
     flex-direction: column;
     list-style: none;
     gap: 16px;
-}
-
-@media (max-width: 40rem) {
-    .nav-desktop {display: none;}
-}
-
-@media (min-width: 40rem) {
-    .nav-mobile {display: none}
 }
 
 .check {
@@ -40,7 +38,11 @@ html, body{
 
 @media (max-width: 40rem) {
     .nav-desktop {display: none;}
+    .nav-mobile {transform: translate(0%);}
+
+    .nav-desktop {display: none;}
     .hamburger {display: block;}
+    .nav-mobile {transform: translate(-150%);}
     .nav-icon-hamburger {display: block;}
     .nav-icon-close {display: none;}
 }
